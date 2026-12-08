@@ -1,0 +1,30 @@
+# The conda environment for colophons_pipeline.ipynb, on a Mac (Apple Silicon) or anywhere else.
+#
+#   conda env create -f environment.yml
+#   conda activate colophons
+#   python -m ipykernel install --user --name colophons --display-name "Python (colophons)"
+#   jupyter lab
+#
+# Then open colophons_pipeline.ipynb and choose the kernel "Python (colophons)". To update the toolkit later:
+#   conda activate colophons && pip install -U git+https://github.com/NWO-Vidi-MsPhys/dh--lorentz--toolkit
+#
+# Optional, for USE_KRAKEN: Kraken 7 wants PyTorch 2.14 or older and scikit-learn 1.7, so give it those first:
+#   conda activate colophons
+#   conda install "pytorch<2.15" "scikit-learn=1.7" "scipy<1.17"
+#   pip install kraken
+name: colophons
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy
+  - scikit-learn
+  - pillow
+  - pytorch
+  - jupyterlab
+  - ipykernel
+  - ipywidgets
+  - git
+  - pip
+  - pip:
+      - git+https://github.com/NWO-Vidi-MsPhys/dh--lorentz--toolkit
