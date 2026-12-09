@@ -23,7 +23,6 @@ dependencies:
   - pytorch
   - jupyterlab
   - ipykernel
-  - ipywidgets
   - git
   - pip
   - pip:
